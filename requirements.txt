@@ -1,0 +1,69 @@
+# ══════════════════════════════════════════════════════════════════════════════
+# Requisitos de Dependencias
+# Amazon Fine Food Reviews - Minería de Datos Avanzada (BCD-7213)
+# Universidad LEAD | I Cuatrimestre 2026
+# ══════════════════════════════════════════════════════════════════════════════
+
+# ─── FRAMEWORKS DE APLICACIÓN WEB ────────────────────────────────────────────
+streamlit==1.32.0                    # Framework para crear dashboards interactivos
+
+# ─── MANIPULACIÓN Y ANÁLISIS DE DATOS ────────────────────────────────────────
+pandas==2.2.1                        # Manipulación de DataFrames
+numpy==1.26.4                        # Operaciones numéricas y arrays
+scipy==1.13.0                        # Funciones científicas y estadísticas
+
+# ─── VISUALIZACIÓN DE DATOS ──────────────────────────────────────────────────
+matplotlib==3.8.3                    # Gráficos estáticos y profesionales
+seaborn==0.13.1                      # Visualizaciones estadísticas elegantes
+plotly==5.20.0                       # Gráficos interactivos y dashboards
+wordcloud==1.9.3                     # Generador de nubes de palabras
+
+# ─── MACHINE LEARNING Y MINERÍA DE DATOS ───────────────────────────────────
+scikit-learn==1.4.1.post1           # Algoritmos de ML (Apriori, clustering, etc)
+tensorflow==2.16.1                   # Framework de deep learning de Google
+keras==3.1.1                         # API de alto nivel para redes neuronales
+mlxtend==0.23.1                      # Extensiones ML (frequent_patterns, association_rules)
+
+# ─── PROCESAMIENTO DE LENGUAJE NATURAL (NLP) ────────────────────────────────
+nltk==3.8.1                          # Toolkit de NLP (tokenización, stopwords)
+regex==2026.4.4                      # Expresiones regulares mejoradas
+
+# ─── WEB SCRAPING ────────────────────────────────────────────────────────────
+requests==2.31.0                     # Cliente HTTP para web scraping
+beautifulsoup4==4.12.3               # Parser HTML/XML
+soupsieve==2.8.3                     # Selectores CSS para BeautifulSoup
+
+# ─── JUPYTER NOTEBOOKS ───────────────────────────────────────────────────────
+jupyter==1.0.0                       # Entorno interactivo Jupyter
+jupyterlab==4.0.9                    # Interfaz mejorada de Jupyter
+ipykernel==7.2.0                     # Kernel de IPython para Jupyter
+notebook==7.0.6                      # Servidor web de notebooks
+
+# ─── UTILIDADES Y UTILIDADES DE DESARROLLO ──────────────────────────────────
+python-dateutil==2.9.0.post0        # Manejo avanzado de fechas y horarios
+pytz==2026.1.post1                   # Timezones y conversiones de fechas
+tqdm==4.67.3                         # Barras de progreso en loops
+
+# ─── SERIALIZACIÓN Y FORMATOS ────────────────────────────────────────────────
+pillow==10.4.0                       # Procesamiento de imágenes
+
+# ─── REQUISITOS TRANSVERSALES E INDIRECT ────────────────────────────────────
+# (Instalados automáticamente como dependencias secundarias)
+
+# pyarrow                            # Serialización columnar eficiente
+# protobuf                           # Serialización de datos de Google
+# h5py                               # Almacenamiento HDF5
+# tensorboard                        # Visualización de TensorFlow
+# grpcio                             # Framework RPC
+# click                              # Creación de CLI
+# packaging                          # Utilidades de package
+# altair                             # Visualización declarativa de datos
+# jsonschema                         # Validación de esquemas JSON
+
+# ══════════════════════════════════════════════════════════════════════════════
+# NOTA: 
+# - Los requisitos están organizados por categoría para facilitar mantenimiento
+# - Todas las versiones están fijadas (==) para garantizar reproducibilidad
+# - Las dependencias secundarias se instalan automáticamente
+# - Para desarrollo local, considere: black, pylint, pytest
+# ══════════════════════════════════════════════════════════════════════════════
